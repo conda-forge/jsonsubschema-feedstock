@@ -1,13 +1,13 @@
 {% set name = "jsonsubschema" %}
-{% set version = "0.0.8" %}
+{% set version = "0.0.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/jsonsubschema-{{ version }}.tar.gz
-  sha256: 39846ece264fe62aae5dd86e71bef8899a5d0869b8be03ab582066acbee7f9d9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/jsonsubschema-{{ version }}.tar.gz
+  sha256: 21e8b53392e602da6feadb59d21471118fe83d068af4b8f7721657177746f2fb
 
 build:
   entry_points:
